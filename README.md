@@ -1,0 +1,1 @@
+# SQLite-va-Python-bilan-ishlash
